@@ -1,0 +1,27 @@
+{
+  "name": "voicevox-cli-notifier",
+  "version": "2.0.0",
+  "description": "CLI-first VOICEVOX notifier for local AI-agent workflows",
+  "main": "bin/voicevox-cli-notifier.js",
+  "type": "module",
+  "bin": {
+    "voicevox-cli-notifier": "./bin/voicevox-cli-notifier.js",
+    "zundamon-speak": "./bin/voicevox-cli-notifier.js"
+  },
+  "scripts": {
+    "test": "node ./bin/voicevox-cli-notifier.js --dry-run --status complete test"
+  },
+  "keywords": [
+    "voicevox",
+    "cli",
+    "zundamon",
+    "claude-code",
+    "voice-notification",
+    "text-to-speech"
+  ],
+  "author": "Urayaha Days",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
