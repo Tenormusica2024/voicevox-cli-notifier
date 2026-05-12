@@ -4,7 +4,7 @@ CLI-first VOICEVOX notifier for local AI-agent workflows.
 
 `voicevox-cli-notifier` speaks short status messages through VOICEVOX from any shell, script, or AI-agent workflow. It does **not** require a Claude MCP server or a separate notification server.
 
-![VOICEVOX CLI Notifier workflow](assets/voicevox-cli-workflow.png)
+![VOICEVOX CLI Notifier workflow with Zundamon voice notification](assets/voicevox-cli-workflow.png)
 
 ## What it does
 
@@ -108,6 +108,16 @@ npm test
 ```
 
 `npm test` runs the CLI in `--dry-run` mode.
+
+## Credits
+
+- VOICEVOX Engine: <https://voicevox.hiroshiba.jp/>
+- VOICEVOX:ずんだもん / Zundamon character guidelines:
+  - <https://zunko.jp/guideline.html>
+  - <https://voicevox.hiroshiba.jp/term/>
+  - <https://zunko.jp/con_ongen_kiyaku.html>
+
+The workflow visual uses Zundamon as a cue for local VOICEVOX voice notifications. Reuse of the character or voice should follow the official guidelines and credit rules above.
 
 ## License
 
