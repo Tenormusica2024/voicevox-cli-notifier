@@ -4,6 +4,8 @@ CLI-first VOICEVOX notifier for local AI-agent workflows.
 
 `voicevox-cli-notifier` speaks short status messages through VOICEVOX from any shell, script, or AI-agent workflow. It does **not** require a Claude MCP server or a separate notification server.
 
+![VOICEVOX CLI Notifier workflow](assets/voicevox-cli-workflow.png)
+
 ## What it does
 
 ```text
